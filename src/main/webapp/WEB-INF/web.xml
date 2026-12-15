@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+	id="WebApp_ID" version="4.0">
+
+	<display-name>OJT_23_Google_Classroom_Project</display-name>
+
+	<servlet>
+		<servlet-name>Spring</servlet-name>
+		<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+		<multipart-config>
+			<max-file-size>20971520</max-file-size>
+			<max-request-size>26214400</max-request-size>
+			<file-size-threshold>0</file-size-threshold>
+		</multipart-config>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>Spring</servlet-name>
+		<url-pattern>/</url-pattern>
+	</servlet-mapping>
+	
+	<!-- Custom 404 Error Page -->
+	<error-page>
+		<error-code>404</error-code>
+		<location>/WEB-INF/views/error-404.jsp</location>
+	</error-page>
+	
+	<!-- Custom 404 Error Page -->
+	<error-page>
+		<error-code>404</error-code>
+		<location>/WEB-INF/views/error-404.jsp</location>
+	</error-page>
+	<error-page>
+		<error-code>400</error-code>
+		<location>/WEB-INF/views/error-404.jsp</location>
+	</error-page>
+
+</web-app>
